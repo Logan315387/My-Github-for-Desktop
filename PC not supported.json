@@ -1,0 +1,28 @@
+
+{
+  "error": {
+    "code": 404,
+    "title": "Error 404",
+    "message": "Your PC cannot run this version of GitHub for Desktop.",
+    "details": "Your PC cannot run this app.",
+    "type": "unsupported_application_version"
+  },
+  "options": {
+    "delete_folder": {
+      "enabled": true,
+      "default": false,
+      "label": "Delete folder"
+    }
+  },
+  "buttons": [
+    {
+      "text": "OK",
+      "action": "close_error"
+    }
+  ],
+  "window": {
+    "title": "Error 404",
+    "icon": "error",
+    "resizable": false
+  }
+}

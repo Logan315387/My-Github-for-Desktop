@@ -1,0 +1,29 @@
+
+{
+  "error": {
+    "code": 405,
+    "title": "Error 405",
+    "message": "This file you are downloading may harm your PC.",
+    "details": "There is no sign of safe code anywhere.",
+    "type": "download_security_warning"
+  },
+  "warning": {
+    "severity": "high",
+    "icon": "warning",
+    "color": "red"
+  },
+  "buttons": [
+    {
+      "text": "Download anyway",
+      "action": "download_anyway"
+    },
+    {
+      "text": "Don't download",
+      "action": "cancel_download"
+    }
+  ],
+  "window": {
+    "title": "Error 405",
+    "resizable": false
+  }
+}

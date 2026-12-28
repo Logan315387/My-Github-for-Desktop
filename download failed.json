@@ -1,0 +1,22 @@
+
+{
+  "error_code": 409,
+  "error_title": "Error 409",
+  "error_message": "There was an error downloading the files.",
+  "error_description": "The application encountered a problem while downloading the required files.",
+  "buttons": {
+    "primary": {
+      "text": "Retry",
+      "action": "retry_download"
+    },
+    "secondary": {
+      "text": "Cancel",
+      "action": "cancel_download"
+    }
+  },
+  "window": {
+    "title": "Error 409",
+    "icon": "error",
+    "resizable": false
+  }
+}

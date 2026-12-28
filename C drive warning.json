@@ -1,0 +1,29 @@
+
+{
+  "error": {
+    "code": 406,
+    "title": "Error 406",
+    "heading": "The file you are downloading may take up space in your C: drive.",
+    "message": "The file size is over 100MB.",
+    "type": "large_download_warning"
+  },
+  "warning": {
+    "severity": "medium",
+    "icon": "drive",
+    "color": "red"
+  },
+  "buttons": [
+    {
+      "text": "Download anyway",
+      "action": "download_anyway"
+    },
+    {
+      "text": "Don't download",
+      "action": "cancel_download"
+    }
+  ],
+  "window": {
+    "title": "Error 406",
+    "resizable": false
+  }
+}
