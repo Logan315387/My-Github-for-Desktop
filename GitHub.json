@@ -1,0 +1,26 @@
+
+{
+  "app_name": "GitHub",
+  "version": "1.0.0",
+  "description": "A Windows application package containing multiple apps and supporting files.",
+  "supported_windows_versions": [
+    "Windows 10",
+    "Windows 11"
+  ],
+  "dll_files": [
+    "codespaces.dll",
+    "gists.dll",
+    "issues.dll",
+    "organizations.dll",
+    "projects.dll",
+    "repository.dll"
+  ],
+  "launcher_details": {
+    "type": "BAT",
+    "launcher_files": [
+      "Start GitHub.bat",
+      "Start Error Maker.bat"
+    ],
+    "purpose": "Launches selected applications from the application folder."
+  }
+}
