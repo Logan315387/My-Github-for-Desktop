@@ -1,0 +1,70 @@
+;Auto-generated Diamond Directive File. Can be deleted without harm.
+.Set CabinetNameTemplate=C:\Users\Logan\Downloads\GitHub for Desktop\~GitHub.CAB
+.Set CompressionType=LZX
+.Set CompressionLevel=7
+.Set InfFileName=C:\Users\Logan\Downloads\GitHub for Desktop\~GitHub_LAYOUT.INF
+.Set RptFileName=C:\Users\Logan\Downloads\GitHub for Desktop\~GitHub.RPT
+.Set MaxDiskSize=CDROM
+.Set ReservePerCabinetSize=0
+.Set InfCabinetLineFormat=*cab#*=Application Source Media,*cabfile*,0
+.Set Compress=on
+.Set CompressionMemory=21
+.Set DiskDirectoryTemplate=
+.Set Cabinet=ON
+.Set MaxCabinetSize=999999999
+.Set InfDiskHeader=
+.Set InfDiskLineFormat=
+.Set InfCabinetHeader=[SourceDisksNames]
+.Set InfFileHeader=
+.Set InfFileHeader1=[SourceDisksFiles]
+.Set InfFileLineFormat=*file*=*cab#*,,*size*,*csum*
+C:\Users\Logan\DOWNLO~1\GITHUB~2\GITHUB~1.MSI
+C:\Users\Logan\DOWNLO~1\GITHUB~2\GITHUB~1.TXT
+C:\Users\Logan\DOWNLO~1\GITHUB~2\STARTG~1.BAT
+C:\Users\Logan\DOWNLO~1\GITHUB~2\GITHUB~1.EXE
+C:\Users\Logan\DOWNLO~1\GITHUB~2\README.txt
+C:\Users\Logan\DOWNLO~1\GITHUB~2\STARTE~1.BAT
+C:\Users\Logan\DOWNLO~1\GITHUB~2\BROSWE~1.SYS
+C:\Users\Logan\DOWNLO~1\GITHUB~2\linker.dll
+C:\Users\Logan\DOWNLO~1\GITHUB~2\DOWNLO~1.DLL
+C:\Users\Logan\DOWNLO~1\GITHUB~2\GITHUB~1.BAT
+C:\Users\Logan\DOWNLO~1\GITHUB~2\GITHUB~2.EXE
+C:\Users\Logan\DOWNLO~1\GITHUB~2\logo.png
+C:\Users\Logan\DOWNLO~1\GITHUB~2\ORGANI~1.DLL
+C:\Users\Logan\DOWNLO~1\GITHUB~2\projects.dll
+C:\Users\Logan\DOWNLO~1\GITHUB~2\CODESP~1.DLL
+C:\Users\Logan\DOWNLO~1\GITHUB~2\gists.dll
+C:\Users\Logan\DOWNLO~1\GITHUB~2\issues.dll
+C:\Users\Logan\DOWNLO~1\GITHUB~2\REPOSI~1.DLL
+C:\Users\Logan\DOWNLO~1\GITHUB~2\GitHub.exe
+C:\Users\Logan\DOWNLO~1\GITHUB~2\ERRORM~1.EXE
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\SC9D26~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\SC7782~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\SCF7D1~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\SC883E~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\SC2854~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\SCFC7A~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\SCD5B9~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\SCA853~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\CAPTUR~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\SC5252~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\SC12DE~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\SC213C~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\SCREEN~4.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\SCREEN~3.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\SCREEN~2.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\SCREEN~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\images.jpg
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\AHOUSE~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\AHOUSE~2.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\SYSTEM~1\NIGHTS~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\GITHUB~1\GITHUB~1.EXE
+C:\Users\Logan\DOWNLO~1\GITHUB~2\APPFIL~1\DONOTR~1.TXT
+C:\Users\Logan\DOWNLO~1\GITHUB~2\APPFIL~1\MENUIC~1.PNG
+C:\Users\Logan\DOWNLO~1\GITHUB~2\APPFIL~1\GITHUB~1.JSO
+C:\Users\Logan\DOWNLO~1\GITHUB~2\ERRORJ~1\CDRIVE~1.JSO
+C:\Users\Logan\DOWNLO~1\GITHUB~2\ERRORJ~1\HARMFU~1.JSO
+C:\Users\Logan\DOWNLO~1\GITHUB~2\ERRORJ~1\PCNOTS~1.JSO
+C:\Users\Logan\DOWNLO~1\GITHUB~2\ERRORJ~1\DOWNLO~1.JSO
+C:\Users\Logan\DOWNLO~1\GITHUB~2\VBSTES~1\WLETTE~1.VBS
+C:\Users\Logan\DOWNLO~1\GITHUB~2\VBSTES~1\test.vbs
