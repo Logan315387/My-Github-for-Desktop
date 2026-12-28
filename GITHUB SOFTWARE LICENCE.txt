@@ -1,0 +1,60 @@
+# GITHUB SOFTWARE LICENCE
+
+**Version 1.0**
+
+**Copyright © 2026 GitHub. All rights reserved.**
+
+## 1. Acceptance of Terms
+
+By installing, downloading or using this software, you agree to follow the terms and conditions outlined in this licence.
+
+## 2. Ownership
+
+The software, its original code, files, designs and documentation remain the property of their respective owners.
+
+Downloading or installing this software does not transfer ownership to you.
+
+## 3. Restrictions
+
+Users must not:
+
+- Modify or redistribute the software without permission.
+- Claim the software as their own creation.
+- Remove copyright notices or ownership information.
+- Distribute modified copies as official releases.
+- Use the software for unlawful activities.
+- Include malicious files or harmful code in redistributed packages.
+
+## 4. Files and Installation
+
+Users must follow the installation instructions.
+
+Required EXE, DLL, SYS, BAT and JSON files must remain in their intended locations unless an official update instructs otherwise.
+
+## 5. Privacy and Security
+
+Users are responsible for protecting their personal information and ensuring that files they download are obtained from trusted sources.
+
+## 6. Third-Party Components
+
+Third-party software and components may have their own licences. Those licences remain applicable to their respective components.
+
+## 7. Disclaimer
+
+This software is provided "AS IS", without guarantees that it will always operate without errors or interruptions.
+
+## 8. Liability
+
+To the extent permitted by applicable law, the creator is not responsible for indirect losses resulting from the use of this software.
+
+Nothing in this licence excludes rights or liabilities that cannot legally be excluded.
+
+## 9. Updates
+
+These terms may be updated when new software versions are released.
+
+## 10. Copyright
+
+Copyright © 2026 GitHub.
+
+All rights reserved.
